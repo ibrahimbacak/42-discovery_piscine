@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+first_name = "ibrahim"
+last_name = "bacak"
+
+print(first_name  + " " + last_name)
